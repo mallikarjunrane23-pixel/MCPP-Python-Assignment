@@ -1,10 +1,10 @@
 for num in range(2, 101):          
-    is_prime = True               
+    prime1 = True               
 
     for i in range(2, num):        
         if num % i == 0:        
-            is_prime = False
+            prime1 = False
             break                  
 
-    if is_prime:
+    if prime1:
         print(num)
